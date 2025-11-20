@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Brian Duuka Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+
+      background: darkcyan;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+/* Logo */
+header .logo img {
+  height: 50px;
+  transition: all 0.3s ease;
+  border-radius: 7px;
+}
+
+
+/* Nav shrink effect */
+header.is-stuck {
+  padding: 6px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+header.is-stuck .logo img {
+  height: 28px;
+}
+
+    /* Full Banner */
+    .about-banner {
+      width: 100%;
+      height: 350px;
+      background: url("about-bg.jpg") center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .about-banner .overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      color: white;
+      max-width: 800px;
+    }
+    .about-banner h1 {
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+    .about-banner p {
+      font-size: 1.2em;
+    }
+
+    /* Sections */
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: darkcyan;
+    }
+    .section p {
+      text-align: center;
+    }
+
+    /* Mission & Vision */
+    .mission-vision {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      text-align: center;
+    }
+    .mission-vision div {
+      flex: 1;
+      min-width: 250px;
+      background: #f0f8f8;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Why Choose Us */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      text-align: center;
+    }
+    .features div {
+      flex: 1;
+      min-width: 200px;
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #eee;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .cta a {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ff6600;
+      color: white;
+      font-size: 1.1em;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .cta a:hover {
+      background: #e65c00;
+    }
+
+    @media(max-width:768px) {
+      .about-banner h1 {
+        font-size: 2em;
+      }
+      .about-banner p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- Header -->
+  <header style="background: darkcyan; padding: 15px; color: white; display:flex; justify-content:space-between; align-items:center;">
+                  <div class="logo">
+    <img src="logo3.png" alt="Logo">
+  </div>
+    <div style="font-size: 1.5em; font-weight: bold;">
+      Brian Duuka Digital Shop
+    </div>
+    <nav>
+      <a href="index.html" style="color:white; margin:0 10px; text-decoration:none;">Home</a>
+      <a href="About us- Brian Duuka.html" style="color:white; margin:0 10px; text-decoration:none;">About Us</a>
+      <a href="CONTACT US.html" style="color:white; margin:0 10px; text-decoration:none;">Contact</a>
+      <a href="sell.html" style="color:white; margin:0 10px; text-decoration:none;">Sell</a>
+
+    </nav>
+  </header>
+
+
+  <!-- Hero Banner -->
+  <div class="about-banner">
+    <div class="overlay">
+      <h1>About Us</h1>
+      <p>Welcome to Brian Duuka Digital Shop – your trusted online store for quality and affordability.</p>
+    </div>
+  </div>
+
+  <!-- Our Story -->
+  <div class="section">
+    <h2>Our Story</h2>
+    <p>Brian Duuka Shop started with a simple idea: to make quality products accessible and affordable for everyone. Since our launch, we have served hundreds of happy customers and continue to grow with passion and dedication.</p>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="section">
+    <h2>Mission & Vision</h2>
+    <div class="mission-vision">
+      <div>
+        <h3>Our Mission</h3>
+        <p>To deliver high-quality products at the best prices while offering excellent customer service.</p>
+      </div>
+      <div>
+        <h3>Our Vision</h3>
+        <p>To become the most trusted online shopping platform in East Africa.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Choose Us -->
+  <div class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+      <div><h3>✔ Affordable Prices</h3><p>We bring you quality at the best market prices.</p></div>
+      <div><h3>✔ Quality Products</h3><p>Every item is carefully selected to meet your needs.</p></div>
+      <div><h3>✔ Fast Delivery</h3><p>Get your products delivered quickly and safely.</p></div>
+      <div><h3>✔ Trusted by Many</h3><p>Our growing customer base is proof of our reliability.</p></div>
+    </div>
+  </div>
+
+  <!-- Call to Action -->
+  <div class="cta">
+    <a href="CONTACT US.html">Contact Us</a>
+  </div>
+
+</body>
+</html>

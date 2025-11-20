@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.main-header {
+  background: darkcyan;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.main-header .logo img {
+  height: 50px;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+.main-header .title {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.main-header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.main-header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Full Banner */
+.about-banner {
+  width: 100%;
+  height: 350px;
+  background: url("about-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.about-banner .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+}
+
+.about-banner h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.about-banner p {
+  font-size: 1.2em;
+}
+
+/* Sections */
+.section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: darkcyan;
+}
+
+.section p {
+  text-align: center;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+.mission-vision div {
+  flex: 1;
+  min-width: 250px;
+  background: #f0f8f8;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Why Choose Us */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+.features div {
+  flex: 1;
+  min-width: 200px;
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.cta a {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ff6600;
+  color: white;
+  font-size: 1.1em;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta a:hover {
+  background: #e65c00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-banner h1 {
+    font-size: 2em;
+  }
+  .about-banner p {
+    font-size: 1em;
+  }
+}
